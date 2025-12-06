@@ -37,4 +37,8 @@ def run_jarvis():
 
         if 'open notepad' in command:
             speak("Open Notepad")
-            os.system("start notepad")      
+            os.system("start notepad")
+
+        elif 'open calculator' in command:
+            speak("Open Calculator")
+            os.system("start calc")      
