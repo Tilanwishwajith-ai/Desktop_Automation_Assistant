@@ -41,4 +41,9 @@ def run_jarvis():
 
         elif 'open calculator' in command:
             speak("Open Calculator")
-            os.system("start calc")      
+            os.system("start calc") 
+
+        elif 'open google' in command:
+            webbrowser.open("google.com")
+        elif 'open youtube' in command:
+            webbrowser.open("youtube.com")     
