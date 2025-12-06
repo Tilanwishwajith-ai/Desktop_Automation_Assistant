@@ -52,3 +52,8 @@ def run_jarvis():
         elif 'close window' in command:
             speak("Closing window")
             pyautogui.hotkey('alt', 'f4')
+
+
+        elif 'type this' in command:
+            text = command.replace("type this", "").strip()
+            pyautogui.write(text)
