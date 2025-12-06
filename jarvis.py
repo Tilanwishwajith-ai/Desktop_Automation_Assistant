@@ -28,3 +28,9 @@ def take_command():
             return command.lower()
         except:
             return "None"
+        
+def run_jarvis():
+    speak("System Online")
+    while True:
+        command = take_command()
+        if 'none' in command: continue       
