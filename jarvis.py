@@ -47,3 +47,8 @@ def run_jarvis():
             webbrowser.open("google.com")
         elif 'open youtube' in command:
             webbrowser.open("youtube.com")     
+
+
+        elif 'close window' in command:
+            speak("Closing window")
+            pyautogui.hotkey('alt', 'f4')
