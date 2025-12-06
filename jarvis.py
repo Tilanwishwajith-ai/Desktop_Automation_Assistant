@@ -15,3 +15,16 @@ def speak(text):
     print(f"Jarvis: {text}")
     engine.say(text)
     engine.runAndWait()
+
+
+def take_command():
+    recognizer = sr.Recognizer()
+    with sr.Microphone() as source:
+        print("Listening...")
+        recognizer.adjust_for_ambient_noise(source)
+        try:
+            audio = recognizer.listen(source, timeout=5)
+            command = recognizer.recognize_google(audio, language='en-US')
+            return command.lower()
+        except:
+            return "None"
