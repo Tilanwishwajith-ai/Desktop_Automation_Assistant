@@ -33,4 +33,8 @@ def run_jarvis():
     speak("System Online")
     while True:
         command = take_command()
-        if 'none' in command: continue       
+        if 'none' in command: continue 
+
+        if 'open notepad' in command:
+            speak("Open Notepad")
+            os.system("start notepad")      
